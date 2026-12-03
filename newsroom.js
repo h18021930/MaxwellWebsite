@@ -12,18 +12,10 @@
   const noResults = newsroom.querySelector('#no-results');
   const archiveSection = newsroom.querySelector('#archive-section');
   const archiveList = newsroom.querySelector('#archive-list');
-  const editionDate = newsroom.querySelector('#edition-date');
   const storyTotal = newsroom.querySelector('#story-total');
   let selectedCategory = 'all';
 
-  const now = new Date();
-  const year = now.getUTCFullYear();
-  const month = String(now.getUTCMonth() + 1).padStart(2, '0');
-  editionDate.dateTime = `${year}-${month}`;
-  editionDate.textContent = now.toLocaleDateString('en-GB', {
-    month: 'long',
-    timeZone: 'UTC'
-  }) + ` ${year}`;
+  const year = new Date().getUTCFullYear();
 
   function categoryFor(story) {
     const category = story.querySelector('.news-meta span')?.textContent.trim().toLowerCase() || '';
