@@ -59,3 +59,16 @@
 .member-course{margin:0;color:var(--muted);line-height:1.45}
 .member-year{margin:8px 0 0;color:var(--accent);font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
 @media(max-width:760px){.team .member-card{flex-basis:min(76vw,290px)}}
+.newsroom-list{max-width:900px}
+.news-story{padding:34px 0;border-top:1px solid var(--line)}
+.news-story:last-child{border-bottom:1px solid var(--line)}
+.news-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;color:var(--muted);font-size:12px;letter-spacing:.04em}
+.news-story h2{font-size:clamp(28px,3.2vw,40px);line-height:1.15;letter-spacing:-.03em;margin:0 0 16px}
+.news-story p{max-width:78ch;margin-bottom:16px}
+.news-story .news-researchers{color:var(--ink);margin-bottom:18px}
+.news-story .text-link{display:inline-block;font-size:14px;font-weight:700}
+.news-visual{float:right;width:min(34%,300px);margin:0 0 18px 28px;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--panel)}
+.news-visual img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.news-visual figcaption{padding:7px 10px;color:var(--muted);font-size:11px}
+.news-story{display:flow-root}
+@media(max-width:760px){.news-visual{float:none;width:100%;max-width:420px;margin:16px 0}}
