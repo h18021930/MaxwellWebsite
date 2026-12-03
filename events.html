@@ -1,65 +1,193 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore Maxwell Society events at King's College London, including lectures, socials, trips, competitions and QUIRK+.">
-  <title>Events | Maxwell Society</title>
-  <link rel="icon" type="image/webp" href="logo.webp">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-</head>
-<body id="top">
-  <header>
-    <nav class="wrap">
-      <a class="brand" href="index.html#home"><img class="brand-logo" src="logo.webp" alt="Maxwell Society logo"><span class="brand-text">MAXWELL<span class="sub">SOCIETY · KCL</span></span></a>
-      <button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="links">☰</button>
-      <div id="links">
-        <a href="index.html#about">About</a>
-        <a href="events.html" class="page-current" aria-current="page">Events</a>
-        <a href="legacy.html">Legacy</a>
-        <a href="index.html#committee">Committee</a>
-        <a href="contact.html">Contact Us</a>
-        <a href="index.html#contact" class="button small">Get involved ↗</a>
-      </div>
-    </nav>
-  </header>
-  <main>
-    <section class="page-hero wrap">
-      <div class="eyebrow">KING'S COLLEGE LONDON / WHAT'S ON</div>
-      <h1>Make room<br>for <em>physics.</em></h1>
-      <p>Join us for the Maxwell Lecture Series, socials, trips, competitions and the QUIRK+ Physics Conference.</p>
-      <a class="button" href="#programme">Explore the programme ↓</a>
-    </section>
-    <section id="programme" class="section shade">
-      <div class="wrap">
-        <div class="eyebrow">01 / OUR PROGRAMME</div>
-        <h2>Events & activities<span class="accent">.</span></h2>
-        <p>There are plenty of ways to learn, meet people and get involved throughout the year.</p>
-        <div class="events">
-          <article><div class="event-icon">01</div><div><span class="tag">LECTURES</span><h3>Maxwell Lecture Series</h3><p>Hear from physicists and speakers exploring ideas, research and career journeys across the subject.</p></div></article>
-          <article><div class="event-icon">02</div><div><span class="tag">COMMUNITY</span><h3>Socials & Trips</h3><p>Meet fellow students at relaxed social events and explore exciting destinations together.</p></div></article>
-          <article><div class="event-icon">03</div><div><span class="tag">CHALLENGES</span><h3>Physics Competitions</h3><p>Test your problem-solving skills, work in teams and take part in physics challenges.</p></div></article>
-          <article><div class="event-icon">04</div><div><span class="tag">CONFERENCE</span><h3>QUIRK+ Physics Conference</h3><p>Join talks and discussions as part of our dedicated QUIRK+ Physics Conference programme.</p></div></article>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Explore Maxwell Society events at King's College London, including lectures, socials, trips, competitions and QUIRK+."
+    >
+    <title>Events | Maxwell Society</title>
+    <link rel="icon" type="image/webp" href="logo.webp">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body id="top">
+    <header>
+      <nav class="wrap">
+        <a class="brand" href="index.html#home">
+          <img
+            class="brand-logo"
+            src="logo.webp"
+            alt="Maxwell Society logo"
+          >
+          <span class="brand-text">MAXWELL<span class="sub">SOCIETY · KCL</span></span>
+        </a>
+        <button
+          id="menu"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="links"
+        >☰</button>
+        <div id="links">
+          <a href="index.html#about">About</a>
+          <a href="events.html" class="page-current" aria-current="page">Events</a>
+          <a href="legacy.html">Legacy</a>
+          <a href="committee.html">Committee</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="index.html#contact" class="button small">Get involved ↗</a>
         </div>
-      </div>
-    </section>
-    <section id="lectures" class="section wrap">
-      <div class="eyebrow">02 / FROM THE LECTURE SERIES</div>
-      <h2>Past lectures<span class="accent">.</span></h2>
-      <p>Browse highlights from the Maxwell Lecture Series. Add each past talk's details, speaker photo and abstract to a card.</p>
-      <div class="carousel lecture-carousel" role="region" aria-label="Past lectures" tabindex="0">
-        <article class="carousel-card lecture-card"><div class="photo-placeholder lecture-photo" role="img" aria-label="Lecturer headshot placeholder"><span aria-hidden="true">+</span><small>Add lecturer headshot</small></div><div class="tag">PAST LECTURE</div><h3>Lecture title</h3><p class="speaker-name">Lecturer name</p><p class="abstract-placeholder">Add a short abstract describing the lecture and its key ideas.</p></article>
-        <article class="carousel-card lecture-card"><div class="photo-placeholder lecture-photo" role="img" aria-label="Lecturer headshot placeholder"><span aria-hidden="true">+</span><small>Add lecturer headshot</small></div><div class="tag">PAST LECTURE</div><h3>Lecture title</h3><p class="speaker-name">Lecturer name</p><p class="abstract-placeholder">Add a short abstract describing the lecture and its key ideas.</p></article>
-        <article class="carousel-card lecture-card"><div class="photo-placeholder lecture-photo" role="img" aria-label="Lecturer headshot placeholder"><span aria-hidden="true">+</span><small>Add lecturer headshot</small></div><div class="tag">PAST LECTURE</div><h3>Lecture title</h3><p class="speaker-name">Lecturer name</p><p class="abstract-placeholder">Add a short abstract describing the lecture and its key ideas.</p></article>
-      </div>
-      <p class="scroll-hint">Scroll sideways to see more lectures <span aria-hidden="true">→</span></p>
-    </section>
-  </main>
-  <footer class="wrap">
-    <a class="brand footer-brand" href="index.html#home"><img class="brand-logo" src="logo.webp" alt="Maxwell Society logo"><span class="brand-text">MAXWELL<span class="sub">SOCIETY · KCL</span></span></a>
-    <p>© <span id="year">2026</span> Maxwell Society · Made by Humayra Shah</p>
-    <a href="#top">Back to top ↑</a>
-  </footer>
-</body>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero wrap">
+        <div class="eyebrow">KING'S COLLEGE LONDON / WHAT'S ON</div>
+        <h1>Make room<br>for <em>physics.</em></h1>
+        <p>
+          Join us for the Maxwell Lecture Series, socials, trips, competitions
+          and the QUIRK+ Physics Conference.
+        </p>
+        <a class="button" href="#programme">Explore the programme ↓</a>
+      </section>
+
+      <section id="programme" class="section shade">
+        <div class="wrap">
+          <div class="eyebrow">OUR PROGRAMME</div>
+          <h2>Events & activities<span class="accent">.</span></h2>
+          <p>
+            There are plenty of ways to learn, meet people and get involved
+            throughout the year.
+          </p>
+          <div class="events">
+            <article>
+              <div class="event-icon">01</div>
+              <div>
+                <span class="tag">LECTURES</span>
+                <h3>Maxwell Lecture Series</h3>
+                <p>
+                  Hear from physicists and speakers exploring ideas, research
+                  and career journeys across the subject.
+                </p>
+              </div>
+            </article>
+            <article>
+              <div class="event-icon">02</div>
+              <div>
+                <span class="tag">COMMUNITY</span>
+                <h3>Socials & Trips</h3>
+                <p>
+                  Meet fellow students at relaxed social events and explore
+                  exciting destinations together.
+                </p>
+              </div>
+            </article>
+            <article>
+              <div class="event-icon">03</div>
+              <div>
+                <span class="tag">CHALLENGES</span>
+                <h3>Physics Competitions</h3>
+                <p>
+                  Test your problem-solving skills, work in teams and take part
+                  in physics challenges.
+                </p>
+              </div>
+            </article>
+            <article>
+              <div class="event-icon">04</div>
+              <div>
+                <span class="tag">CONFERENCE</span>
+                <h3>QUIRK+ Physics Conference</h3>
+                <p>
+                  Join talks and discussions as part of our dedicated QUIRK+
+                  Physics Conference programme.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="lectures" class="section wrap">
+        <div class="eyebrow">FROM THE LECTURE SERIES</div>
+        <h2>Past lectures<span class="accent">.</span></h2>
+        <p>
+          Browse highlights from the Maxwell Lecture Series. Add each past
+          talk's details, speaker photo and abstract to a card.
+        </p>
+        <div
+          class="carousel lecture-carousel"
+          role="region"
+          aria-label="Past lectures"
+          tabindex="0"
+        >
+          <article class="carousel-card lecture-card">
+            <div
+              class="photo-placeholder lecture-photo"
+              role="img"
+              aria-label="Lecturer headshot placeholder"
+            >
+              <span aria-hidden="true">+</span>
+              <small>Add lecturer headshot</small>
+            </div>
+            <div class="tag">PAST LECTURE</div>
+            <h3>Lecture title</h3>
+            <p class="speaker-name">Lecturer name</p>
+            <p class="abstract-placeholder">
+              Add a short abstract describing the lecture and its key ideas.
+            </p>
+          </article>
+          <article class="carousel-card lecture-card">
+            <div
+              class="photo-placeholder lecture-photo"
+              role="img"
+              aria-label="Lecturer headshot placeholder"
+            >
+              <span aria-hidden="true">+</span>
+              <small>Add lecturer headshot</small>
+            </div>
+            <div class="tag">PAST LECTURE</div>
+            <h3>Lecture title</h3>
+            <p class="speaker-name">Lecturer name</p>
+            <p class="abstract-placeholder">
+              Add a short abstract describing the lecture and its key ideas.
+            </p>
+          </article>
+          <article class="carousel-card lecture-card">
+            <div
+              class="photo-placeholder lecture-photo"
+              role="img"
+              aria-label="Lecturer headshot placeholder"
+            >
+              <span aria-hidden="true">+</span>
+              <small>Add lecturer headshot</small>
+            </div>
+            <div class="tag">PAST LECTURE</div>
+            <h3>Lecture title</h3>
+            <p class="speaker-name">Lecturer name</p>
+            <p class="abstract-placeholder">
+              Add a short abstract describing the lecture and its key ideas.
+            </p>
+          </article>
+        </div>
+        <p class="scroll-hint">
+          Scroll sideways to see more lectures
+          <span aria-hidden="true">→</span>
+        </p>
+      </section>
+    </main>
+
+    <footer class="wrap">
+      <a class="brand footer-brand" href="index.html#home">
+        <img
+          class="brand-logo"
+          src="logo.webp"
+          alt="Maxwell Society logo"
+        >
+        <span class="brand-text">MAXWELL<span class="sub">SOCIETY · KCL</span></span>
+      </a>
+      <p>© <span id="year">2026</span> Maxwell Society · Made by Humayra Shah</p>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </body>
 </html>

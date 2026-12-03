@@ -9,8 +9,14 @@
 .photo-placeholder small{color:var(--muted);font-size:12px}
 .photo-placeholder img{width:100%;height:100%;object-fit:cover}
 .lecture-photo,.member-photo{aspect-ratio:4/3;margin-bottom:22px;border-radius:4px}
-.member-photo{aspect-ratio:4/3;border:0}
-.member-photo img{transform:scale(1.2)}
+.member-photo{position:relative;aspect-ratio:4/3;border:0}
+.member-photo img{transform:scale(1.2);filter:grayscale(1)}
+.member-doodle{position:absolute;z-index:1;width:46px;height:46px;overflow:visible;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 3px rgba(0,0,0,.85));pointer-events:none}
+.member-doodle--top-left{top:12px;left:12px}
+.member-doodle--top-right{top:12px;right:12px}
+.member-doodle--bottom-left{bottom:12px;left:12px}
+.member-doodle--bottom-right{right:12px;bottom:12px}
+.regienne-portrait{object-position:center 25%}
 .lecture-card h3,.member-card h3{margin-top:8px}
 .lecture-card .speaker-name{color:var(--ink);font-weight:600;margin-bottom:14px}
 .lecture-card .abstract-placeholder{margin-top:0}
@@ -43,3 +49,12 @@
 .contact-options{grid-template-columns:repeat(2,minmax(0,1fr));max-width:860px}
 @media(max-width:760px){.page-hero{padding-block:70px 55px;min-height:0}.legacy-feature{grid-template-columns:1fr;gap:32px}.legacy-portrait img{max-height:420px;object-position:center 18%}.legacy-cards{grid-template-columns:1fr}}
 @media(max-width:760px){.contact-options{grid-template-columns:1fr}}
+.member-card{padding:18px;border:1px solid var(--line);border-radius:8px;background:linear-gradient(155deg,var(--panel),#171222);transition:transform .2s,border-color .2s}
+.team .member-card{flex-basis:clamp(250px,26vw,300px)}
+.member-card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.member-card .member-photo{margin-bottom:18px;border-radius:6px}
+.member-role{display:inline-block;padding:5px 9px;border:1px solid #5b4778;border-radius:3px;color:var(--accent);font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+.member-card h3{margin:12px 0 8px;font-size:22px}
+.member-course{margin:0;color:var(--muted);line-height:1.45}
+.member-year{margin:8px 0 0;color:var(--accent);font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+@media(max-width:760px){.team .member-card{flex-basis:min(76vw,290px)}}

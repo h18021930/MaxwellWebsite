@@ -4,7 +4,8 @@ A standalone, responsive static website. No frameworks, accounts, dependencies o
 
 ## Pages
 
-- `index.html` — home, about, committee and membership information.
+- `index.html` — home, about and membership information.
+- `committee.html` — committee members and their roles.
 - `events.html` — events programme and horizontally scrollable past-lecture cards.
 - `legacy.html` — James Clerk Maxwell at King's, the Society's 1935 founding and physics alumni and researchers connected to King's.
 - `contact.html` — contact options, Maxwell Society Instagram and a placeholder Google Form link for ideas.
