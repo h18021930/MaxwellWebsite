@@ -10,7 +10,15 @@
     <title>Maxwell Newsroom | Maxwell Society</title>
     <link rel="icon" type="image/webp" href="logo.webp">
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="newsroom.css">
     <script src="script.js" defer></script>
+    <script src="newsroom.js" defer></script>
   </head>
   <body id="top">
     <header>
@@ -40,27 +48,63 @@
       </nav>
     </header>
 
-    <main>
-      <section class="page-hero wrap">
-        <div class="eyebrow">DISCOVERIES / PHYSICS AT KING'S</div>
-        <h1>The Maxwell<br><em>Newsroom.</em></h1>
-        <p>Discoveries, ideas and breakthroughs from the physics community at King's College London.</p>
-        <a class="button" href="#stories">Explore the stories ↓</a>
+    <main class="newsroom-main">
+      <section class="review-masthead" aria-labelledby="review-title">
+        <div class="review-wrap">
+          <div class="masthead-topline">
+            <p>KING'S COLLEGE LONDON</p>
+            <p>THE MAXWELL SOCIETY · EST. 1935</p>
+            <p>STUDENT-EDITED SCIENCE</p>
+          </div>
+          <div class="masthead-title-block">
+            <h1 id="review-title">The Maxwell <em>Review</em></h1>
+            <p class="review-subtitle"><em>Physics in progress. Discovery in motion.</em></p>
+          </div>
+          <div class="masthead-dateline">
+            <span>Research, ideas &amp; discoveries</span>
+            <time id="edition-date" datetime="2026-12">December 2026</time>
+            <a href="#stories">Read this edition ↓</a>
+          </div>
+        </div>
       </section>
 
-      <section id="stories" class="section shade">
-        <div class="wrap">
-          <div class="eyebrow">RESEARCH & IDEAS</div>
-          <h2>From the physics community<span class="accent">.</span></h2>
-          <div class="newsroom-list">
+      <section class="editorial-intro review-wrap" aria-labelledby="editorial-intro-title">
+        <div class="editorial-intro-label">FROM THE PHYSICS DESK <span>·</span> LONDON</div>
+        <h2 id="editorial-intro-title">A closer look at the ideas changing how we see the universe.</h2>
+      </section>
+
+      <section class="research-tools review-wrap" aria-label="Research categories">
+        <nav class="category-nav" aria-label="Filter stories by research category">
+          <button type="button" class="category-filter is-active" data-filter="all" aria-pressed="true">All research</button>
+          <button type="button" class="category-filter" data-filter="quantum" aria-pressed="false">Quantum Physics</button>
+          <button type="button" class="category-filter" data-filter="particle" aria-pressed="false">Particle Physics</button>
+          <button type="button" class="category-filter" data-filter="cosmology" aria-pressed="false">Cosmology</button>
+          <button type="button" class="category-filter" data-filter="photonics" aria-pressed="false">Photonics</button>
+          <button type="button" class="category-filter" data-filter="biophysics" aria-pressed="false">Biophysics</button>
+          <button type="button" class="category-filter" data-filter="condensed" aria-pressed="false">Condensed Matter</button>
+          <button type="button" class="category-filter" data-filter="other" aria-pressed="false">Other Research</button>
+        </nav>
+      </section>
+
+      <p class="review-wrap story-status" id="story-status" role="status" aria-live="polite"></p>
+
+      <section id="stories" class="review-wrap story-section" aria-labelledby="story-section-title">
+        <div class="story-section-heading">
+          <div>
+            <p class="editorial-intro-label">THE CURRENT EDITION <span>·</span> <span id="story-total">20 stories</span></p>
+            <h2 id="story-section-title">Across the disciplines</h2>
+          </div>
+          <p>New questions, careful measurements and unexpected connections.</p>
+        </div>
+        <div class="newsroom-list">
             <article class="news-story">
               <div class="news-meta"><time datetime="2026-10-19">19 October 2026</time><span>Photonics &amp; Nanotechnology</span></div>
-              <figure class="news-visual"><img src="https://www.kcl.ac.uk/newimages/nmes/news/anatoly-nanohelicoid/anatoly-nanohelicoid.x70cdb81e.png" alt="Nanoparticle structure for producing twisted light" loading="lazy" decoding="async"><figcaption>Image: King's College London</figcaption></figure>
+              <figure class="news-visual"><img src="https://www.kcl.ac.uk/newimages/nmes/news/anatoly-nanohelicoid/anatoly-nanohelicoid.x70cdb81e.png" alt="Nanoparticle structure for producing twisted light" loading="eager" fetchpriority="high" decoding="async"><figcaption>Image: King's College London</figcaption></figure>
               <h2>Engineering light at the nanoscale</h2>
               <p>What if we could control the way light twists using nothing more than an electrical current? Researchers led by Professor Anatoly Zayats at King's have developed a nanoscale light source that produces circularly polarised light using specially engineered gold nanoparticles and quantum tunnelling.</p>
               <p>Published in <em>Science</em>, the discovery could contribute to more sensitive chemical detectors, advanced displays, optical communications and future quantum technologies. It represents an important step towards controlling light directly on computer-chip-sized devices.</p>
               <p class="news-researchers"><strong>King's researcher:</strong> Professor Anatoly Zayats</p>
-              <a class="text-link" href="https://www.kcl.ac.uk/news/new-way-to-control-fundamentals-of-light-may-pave-a-way-for-advanced-sensing-and-displays" target="_blank" rel="noopener noreferrer">Read the original research story ↗</a>
+              <a class="text-link" href="https://www.kcl.ac.uk/news/new-way-to-control-fundamentals-of-light-may-pave-a-way-for-advanced-sensing-and-displays" target="_blank" rel="noopener noreferrer">Read the story ↗</a>
             </article>
 
             <article class="news-story">
@@ -80,6 +124,17 @@
               <p>For decades, string theory has attempted to reconcile quantum mechanics with gravity, yet testing its predictions has remained an enormous challenge. Researchers at King's and their collaborators are exploring how artificial intelligence could change that.</p>
               <p>By combining machine learning, statistical techniques and theoretical dark matter models, the researchers have developed an approach to investigating predictions associated with extra spatial dimensions. The work offers a possible route towards testing aspects of string theory, rather than proving the theory itself.</p>
               <a class="text-link" href="https://www.kcl.ac.uk/news/string-theory-finally-testable-with-power-of-ai" target="_blank" rel="noopener noreferrer">Read the original research story ↗</a>
+            </article>
+
+            <article class="news-story">
+              <div class="news-meta"><time datetime="2026-07-06">6 July 2026</time><span>Astronomy &amp; Cosmology</span></div>
+              <figure class="news-visual"><img src="https://www.kcl.ac.uk/newimages/nmes/news/Keir-Rogers-LSST-Launch/lsst-stars-in-the-southern-hemisphere-from-a-telescope.xab813d83.png?f=webp" alt="Star field over the southern hemisphere" loading="lazy" decoding="async"><figcaption>Image: King's College London</figcaption></figure>
+              <h2>Capturing a movie of the universe</h2>
+              <p>What if, instead of simply photographing the universe, we could watch it evolve?</p>
+              <p>King's cosmologists are participating in the Rubin Legacy Survey of Space and Time, an ambitious international project that will repeatedly photograph the southern sky over ten years. The observatory is expected to catalogue approximately 20 billion galaxies and 17 billion stars.</p>
+              <p>At King's, researchers will combine these observations with machine learning and gravitational lensing to investigate the nature of dark matter and better understand how galaxies evolve.</p>
+              <p class="news-researchers"><strong>King's researcher:</strong> Dr Keir Rogers.</p>
+              <a class="text-link" href="https://www.kcl.ac.uk/news/kings-helps-shoot-first-ever-high-definition-movie-of-the-universe?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer">Read the original research story ↗</a>
             </article>
 
             <article class="news-story">
@@ -124,6 +179,17 @@
             </article>
 
             <article class="news-story">
+              <div class="news-meta"><time datetime="2025-12-09">9 December 2025</time><span>Experimental Particle Physics</span></div>
+              <figure class="news-visual"><img src="https://www.kcl.ac.uk/newimages/nmes/news/jim-lz-2025/jim-lz-2025-1.xdce0dd75.png?f=webp" alt="Inside the LUX-ZEPLIN outer detector" loading="lazy" decoding="async"><figcaption>Image: King's College London</figcaption></figure>
+              <h2>Exploring the invisible universe with unprecedented sensitivity</h2>
+              <p>The search for dark matter has entered previously unexplored territory. Researchers working on the international LUX-ZEPLIN experiment have established new constraints on the properties of low-mass dark matter candidates.</p>
+              <p>The experiment also identified a neutrino signal capable of mimicking dark matter interactions. Understanding these signals is essential for distinguishing genuine discoveries from naturally occurring background events.</p>
+              <p>Although dark matter remains elusive, the findings narrow the possibilities for what it could be.</p>
+              <p class="news-researchers"><strong>King's researchers:</strong> Experimental Particle and Astroparticle Physics Group.</p>
+              <a class="text-link" href="https://www.kcl.ac.uk/news/kings-physicists-push-limits-of-dark-matter-detection-in-global-first?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer">Read the original research story ↗</a>
+            </article>
+
+            <article class="news-story">
               <div class="news-meta"><time datetime="2025-12-02">2 December 2025</time><span>Quantum Technology</span></div>
               <figure class="news-visual"><img src="https://www.kcl.ac.uk/newimages/nmes/news/neuromorphic-levitating-particles-james-millen/neuromorphic-levitating-particle-title.x2e59b1e2.png" alt="Image accompanying research on levitating particle sensors" loading="lazy" decoding="async"><figcaption>Image: King's College London</figcaption></figure>
               <h2>Floating particles and the future of precision sensing</h2>
@@ -132,6 +198,17 @@
               <p>Published in <em>Nature Communications</em>, the research could contribute to more accurate navigation systems and future experiments investigating exceptionally weak forces, gravitational waves and dark matter.</p>
               <p class="news-researchers"><strong>King's researchers:</strong> Professor James Millen and Dr Yugang Ren.</p>
               <a class="text-link" href="https://www.kcl.ac.uk/news/new-levitating-sensors-could-pave-way-to-dark-matter-detection-and-quantum-sensing" target="_blank" rel="noopener noreferrer">Read the original research story ↗</a>
+            </article>
+
+            <article class="news-story">
+              <div class="news-meta"><time datetime="2025-11-20">20 November 2025</time><span>Optics &amp; Soft Matter Physics</span></div>
+              <figure class="news-visual"><img src="https://cdn.journals.aps.org/journals/PRL/key_images/10.1103/5xd9-4tjj.png" alt="Optical tweezers and a levitated microparticle" loading="lazy" decoding="async"><figcaption>Image: American Physical Society</figcaption></figure>
+              <h2>Charging particles with nothing but light</h2>
+              <p>Lasers can do much more than illuminate objects. An international team involving King's physicists has investigated how optical tweezers can trap microscopic particles while simultaneously changing and measuring their electrical charge.</p>
+              <p>Using a tiny silica sphere suspended in air, the researchers demonstrated that the charging behaviour could be explained through a two-photon process.</p>
+              <p>Published in <em>Physical Review Letters</em>, the research improves our understanding of light-matter interactions and the precision manipulation of microscopic objects.</p>
+              <p class="news-researchers"><strong>King's researcher:</strong> Professor James Millen.</p>
+              <a class="text-link" href="https://doi.org/10.1103/5xd9-4tjj?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer">Read the original research paper ↗</a>
             </article>
 
             <article class="news-story">
@@ -146,6 +223,70 @@
             </article>
 
             <article class="news-story">
+              <div class="news-meta"><time datetime="2025-09-11">11 September 2025</time><span>Quantum Physics &amp; Thermodynamics</span></div>
+              <figure class="news-visual"><img src="https://www.kcl.ac.uk/newimages/nmes/news/mark-mitchison-quantum-clock/mark-mitchison-clock-thumbnail.x7bb8439e.png?f=webp" alt="Illustration accompanying research on clocks made from random events" loading="lazy" decoding="async"><figcaption>Image: King's College London</figcaption></figure>
+              <h2>Can randomness tell us the time?</h2>
+              <p>A ticking clock might seem like the opposite of randomness, yet researchers at King's have developed a mathematical framework that allows unpredictable sequences of events to act as clocks.</p>
+              <p>The research investigates the relationship between timekeeping, fluctuations and the underlying quantum behaviour of physical systems.</p>
+              <p>By studying the precision of clocks constructed from random processes, physicists could gain new insights into the fundamental relationship between time, thermodynamics and quantum mechanics.</p>
+              <a class="text-link" href="https://www.kcl.ac.uk/news/clocks-created-from-random-events-can-probe-quantumness-of-universe?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer">Read the original research story ↗</a>
+            </article>
+
+            <article class="news-story">
+              <div class="news-meta"><time datetime="2025-04-16">16 April 2025</time><span>Astroparticle Physics</span></div>
+              <figure class="news-visual"><img src="https://www.kcl.ac.uk/newimages/nmes/news/doddy-marsh-nature-article-axion-quasiparticle/doddy-marsh-dark-matter-axion-quasiparticle.x82b7a915.jpg?f=webp" alt="Image accompanying a proposed axion dark matter detector" loading="lazy" decoding="async"><figcaption>Image: King's College London</figcaption></figure>
+              <h2>Tuning into the frequencies of dark matter</h2>
+              <p>Could discovering dark matter be as simple as tuning a radio?</p>
+              <p>Scientists from King's, Harvard and other international institutions have proposed a detector capable of searching for axions, hypothetical particles that could account for dark matter.</p>
+              <p>The proposed instrument would search across frequencies for evidence of these extremely weakly interacting particles. Published in <em>Nature</em>, the research establishes the foundations for a new generation of dark matter experiments.</p>
+              <p class="news-researchers"><strong>King's researcher:</strong> Dr David Marsh.</p>
+              <a class="text-link" href="https://www.kcl.ac.uk/news/cosmic-radio-could-find-dark-matter-in-15-years?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer">Read the original research story ↗</a>
+            </article>
+
+            <article class="news-story">
+              <div class="news-meta"><time datetime="2025-04-14">14 April 2025</time><span>Cosmology</span></div>
+              <figure class="news-visual"><img src="https://www.kcl.ac.uk/newimages/nmes/news/doddy-marsh-dwarf-galaxies/doddy-dwarf-galaxy-thumbnail.xfd3972c5.png?f=webp" alt="Dwarf galaxy NGC 4214" loading="lazy" decoding="async"><figcaption>Image: King's College London</figcaption></figure>
+              <h2>What tiny galaxies reveal about dark matter</h2>
+              <p>Some of the smallest galaxies in the universe could hold the answers to one of its biggest mysteries.</p>
+              <p>Researchers have used dwarf galaxies to establish new constraints on the minimum possible mass of dark matter particles. These galaxies are particularly valuable to physicists because their behaviour is strongly influenced by dark matter.</p>
+              <p>The findings help eliminate potential candidates and bring scientists closer to understanding the invisible material responsible for much of the universe's gravitational structure.</p>
+              <a class="text-link" href="https://www.kcl.ac.uk/news/dwarf-galaxies-reveal-new-lowest-mass-for-dark-matter?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer">Read the original research story ↗</a>
+            </article>
+
+            <article class="news-story">
+              <div class="news-meta"><time datetime="2025-02-20">20 February 2025</time><span>Experimental Particle Physics</span></div>
+              <figure class="news-visual"><img src="https://www.kcl.ac.uk/newimages/nmes/CERN.x773d063f.jpg?w=780&amp;h=585&amp;crop=780,440,0,73&amp;f=webp" alt="The CERN tunnel associated with the MoEDAL experiment" loading="lazy" decoding="async"><figcaption>CERN</figcaption></figure>
+              <h2>Searching for nature's missing magnetic poles</h2>
+              <p>Every ordinary magnet has a north and south pole. But could an isolated magnetic pole exist?</p>
+              <p>The international MoEDAL collaboration, which includes researchers from King's, has conducted a search for magnetic monopoles and particles carrying exceptionally large electrical charges using data from the Large Hadron Collider.</p>
+              <p>Although no discovery was established, the experiment placed significant constraints on the properties of these hypothetical particles.</p>
+              <p>Published in <em>Physical Review Letters</em>, the research explores physics beyond the Standard Model.</p>
+              <p class="news-researchers"><strong>King's researchers:</strong> Theoretical Particle Physics and Cosmology Group, through the MoEDAL collaboration.</p>
+              <a class="text-link" href="https://doi.org/10.1103/PhysRevLett.134.071802?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer">Read the original research paper ↗</a>
+            </article>
+
+            <article class="news-story">
+              <div class="news-meta"><time datetime="2024-09-03">3 September 2024</time><span>Photonics &amp; Nanotechnology</span></div>
+              <figure class="news-visual"><img src="https://www.kcl.ac.uk/newimages/nmes/main-article-780X450/nicola-chirality/chirality-thumbnail.x89b19f99.jpg?f=webp" alt="Illustration of a chiral vortex of light" loading="lazy" decoding="async"><figcaption>Image: King's College London</figcaption></figure>
+              <h2>Using twisted light to see molecules differently</h2>
+              <p>Much like our left and right hands, certain molecules exist in mirror-image forms. Despite having almost identical structures, these molecules can behave very differently inside the human body.</p>
+              <p>An international research team involving King's has developed an unusual structure of light known as a chiral vortex. Its properties allow scientists to distinguish molecular mirror images more effectively.</p>
+              <p>Published in <em>Nature Photonics</em>, the discovery could have important applications in pharmaceutical development, medical diagnostics and chemical analysis.</p>
+              <a class="text-link" href="https://www.kcl.ac.uk/news/new-chiral-vortex-of-light-allows-chemists-to-see-molecules-through-the-mirror?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer">Read the original research story ↗</a>
+            </article>
+
+            <article class="news-story">
+              <div class="news-meta"><time datetime="2024-04-29">29 April 2024</time><span>Computational Physics &amp; Biophysics</span></div>
+              <figure class="news-visual"><img src="https://www.kcl.ac.uk/newimages/nmes/main-article-780X450/chris-lorenz-nanoparticle-story/chris-lorenz-nanoparticle-story-1.x3f29f001.png?f=webp" alt="Visualization of a nanoparticle for drug delivery" loading="lazy" decoding="async"><figcaption>Image: King's College London</figcaption></figure>
+              <h2>Designing better medicines through molecular physics</h2>
+              <p>The effectiveness of a medicine depends not only on its chemical composition but also on how successfully it reaches its target.</p>
+              <p>Researchers from the physics and chemistry departments at King's have combined molecular simulations with machine learning to investigate how an anticancer peptide behaves inside a polymer nanoparticle.</p>
+              <p>By understanding these interactions at the molecular level, scientists could develop more effective methods of drug delivery.</p>
+              <p>Published in <em>Nano Letters</em>, the research demonstrates how computational physics can contribute directly to medical innovation.</p>
+              <a class="text-link" href="https://www.kcl.ac.uk/news/interdisciplinary-scientists-revolutionise-drug-design-through-simulations?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer">Read the original research story ↗</a>
+            </article>
+
+            <article class="news-story">
               <div class="news-meta"><time datetime="2024-03-21">21 March 2024</time><span>Gravity &amp; Quantum Physics</span></div>
               <figure class="news-visual"><img src="https://www.kcl.ac.uk/newimages/nmes/physics/black-hole-quantum.xde633a35.png" alt="Black hole quantum simulation" loading="lazy" decoding="async"><figcaption>Image: King's College London</figcaption></figure>
               <h2>Creating a black hole in the laboratory</h2>
@@ -155,8 +296,35 @@
               <p class="news-researchers"><strong>King's researcher:</strong> Professor Ruth Gregory.</p>
               <a class="text-link" href="https://www.kcl.ac.uk/news/breakthrough-black-hole-simulation-could-test-space-time-and-matter-concepts" target="_blank" rel="noopener noreferrer">Read the original research story ↗</a>
             </article>
-          </div>
+
+            <article class="news-story">
+              <div class="news-meta"><time datetime="2024-02-26">26 February 2024</time><span>Theoretical Physics &amp; Cosmology</span></div>
+              <figure class="news-visual"><img src="https://www.kcl.ac.uk/newimages/nmes/main-article-780X450/doddy-and-malc-dark-matter/malcolm-story-1.xf5239ddb.jpg?f=webp" alt="Image accompanying King's research on axion stars" loading="lazy" decoding="async"><figcaption>Image: King's College London</figcaption></figure>
+              <h2>Exploding stars made of dark matter</h2>
+              <p>Could stars exist that are made entirely from invisible matter?</p>
+              <p>Physicists at King's have investigated the possibility that hypothetical particles called axions could accumulate into compact structures known as axion stars.</p>
+              <p>Under certain conditions, these structures could become unstable, producing observable radiation and potentially revealing the existence of dark matter.</p>
+              <p>The research provides a fascinating connection between particle physics, gravitational interactions and astronomical observations.</p>
+              <p class="news-researchers"><strong>King's researchers:</strong> Liina Chung-Jukko, Charis Pooni, Professor Malcolm Fairbairn, Professor Eugene Lim and Dr David Marsh.</p>
+              <a class="text-link" href="https://www.kcl.ac.uk/news/kings-scientists-edge-closer-to-finding-truth-behind-dark-matter?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer">Read the original research story ↗</a>
+            </article>
+
+          <aside class="recent-column" id="recent-column" aria-labelledby="recent-title" hidden>
+            <p class="editorial-intro-label">THE LATEST</p>
+            <h2 id="recent-title">Recent research</h2>
+            <ol id="recent-list"></ol>
+          </aside>
+          <p class="no-results" id="no-results" role="status" hidden>No stories in this category yet. Choose another research category.</p>
         </div>
+      </section>
+
+      <section class="review-wrap archive-section" id="archive-section" aria-labelledby="archive-title" hidden>
+        <div class="archive-heading">
+          <p class="editorial-intro-label">FROM THE ARCHIVES <span>·</span> SCIENCE IN CONTEXT</p>
+          <h2 id="archive-title">Earlier work, still unfolding.</h2>
+          <p>Research has a long life. Revisit stories from earlier editions.</p>
+        </div>
+        <ol id="archive-list" class="archive-list"></ol>
       </section>
     </main>
 
