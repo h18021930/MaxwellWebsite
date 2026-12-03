@@ -22,6 +22,8 @@
 .carousel::-webkit-scrollbar-thumb{background:#74638e;border-radius:8px}
 @media(max-width:760px){.carousel-card{flex-basis:min(82vw,360px)}}
 #links .page-current{color:var(--accent)}
+#links>a:last-child{padding:10px 16px;background:var(--primary);color:white;border-radius:4px;font-weight:700;transition:transform .2s,background .2s}
+#links>a:last-child:hover{transform:translateY(-2px);background:#7c3aed;color:white}
 .page-hero{padding-block:110px 80px;min-height:390px;background:radial-gradient(ellipse at 78% 45%,#25133f 0%,transparent 58%)}
 .page-hero h1{max-width:850px}
 .page-hero p{max-width:640px;font-size:18px;margin-bottom:28px}
