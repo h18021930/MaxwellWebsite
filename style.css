@@ -76,3 +76,7 @@
 .news-visual figcaption{padding:7px 10px;color:var(--muted);font-size:11px}
 .news-story{display:flow-root}
 @media(max-width:760px){.news-visual{float:none;width:100%;max-width:420px;margin:16px 0}}
+h1 em,
+h1 .accent,
+h2 .accent,
+.contact h2 span{color:var(--ink)}

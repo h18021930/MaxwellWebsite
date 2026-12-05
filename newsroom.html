@@ -10,12 +10,6 @@
     <title>Maxwell Newsroom | Maxwell Society</title>
     <link rel="icon" type="image/webp" href="logo.webp">
     <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
-      rel="stylesheet"
-    >
     <link rel="stylesheet" href="newsroom.css">
     <script src="script.js" defer></script>
     <script src="newsroom.js" defer></script>
@@ -49,52 +43,40 @@
     </header>
 
     <main class="newsroom-main">
-      <section class="review-masthead" aria-labelledby="review-title">
-        <div class="review-wrap">
-          <div class="masthead-topline">
-            <p>KING'S COLLEGE LONDON</p>
-            <p>THE MAXWELL SOCIETY · EST. 1935</p>
-            <p>STUDENT-EDITED SCIENCE</p>
-          </div>
-          <div class="masthead-title-block">
-            <h1 id="review-title">The Maxwell <em>Review</em></h1>
-            <p class="review-subtitle"><em>Physics in progress. Discovery in motion.</em></p>
-          </div>
-          <div class="masthead-dateline">
-            <span>Research, ideas &amp; discoveries</span>
-            <time id="edition-date" datetime="2026">2026</time>
-            <a href="#stories">Read this edition ↓</a>
-          </div>
-        </div>
+      <section class="page-hero wrap">
+        <div class="eyebrow">KING'S COLLEGE LONDON / RESEARCH</div>
+        <h1>Maxwell<br><em>Newsroom.</em></h1>
+        <p>Discover the ideas, people and breakthroughs shaping physics at King's.</p>
+        <a class="button" href="#stories">Explore the latest research ↓</a>
       </section>
 
-      <section class="editorial-intro review-wrap" aria-labelledby="editorial-intro-title">
+      <section class="section wrap" aria-labelledby="editorial-intro-title">
+        <div class="eyebrow">RESEARCH, IDEAS &amp; DISCOVERIES</div>
         <h2 id="editorial-intro-title">A closer look at the ideas changing how we see the universe.</h2>
+        <p>Explore recent discoveries and research from King's physics community.</p>
       </section>
 
-      <section class="research-tools review-wrap" aria-label="Research categories">
-        <nav class="category-nav" aria-label="Filter stories by research category">
-          <button type="button" class="category-filter is-active" data-filter="all" aria-pressed="true">All research</button>
-          <button type="button" class="category-filter" data-filter="quantum" aria-pressed="false">Quantum Physics</button>
-          <button type="button" class="category-filter" data-filter="particle" aria-pressed="false">Particle Physics</button>
-          <button type="button" class="category-filter" data-filter="cosmology" aria-pressed="false">Cosmology</button>
-          <button type="button" class="category-filter" data-filter="photonics" aria-pressed="false">Photonics</button>
-          <button type="button" class="category-filter" data-filter="biophysics" aria-pressed="false">Biophysics</button>
-          <button type="button" class="category-filter" data-filter="condensed" aria-pressed="false">Condensed Matter</button>
-          <button type="button" class="category-filter" data-filter="other" aria-pressed="false">Other Research</button>
-        </nav>
-      </section>
-
-      <p class="review-wrap story-status" id="story-status" role="status" aria-live="polite"></p>
-
-      <section id="stories" class="review-wrap story-section" aria-labelledby="story-section-title">
-        <div class="story-section-heading">
-          <div>
-            <p class="editorial-intro-label">THE CURRENT EDITION <span>·</span> <span id="story-total">20 stories</span></p>
-            <h2 id="story-section-title">Across the disciplines</h2>
-          </div>
-          <p>New questions, careful measurements and unexpected connections.</p>
+      <section class="section shade research-tools" aria-label="Research categories">
+        <div class="wrap">
+          <div class="eyebrow">BROWSE BY SUBJECT</div>
+          <nav class="category-nav" aria-label="Filter stories by research category">
+            <button type="button" class="category-filter is-active" data-filter="all" aria-pressed="true">All research</button>
+            <button type="button" class="category-filter" data-filter="quantum" aria-pressed="false">Quantum Physics</button>
+            <button type="button" class="category-filter" data-filter="particle" aria-pressed="false">Particle Physics</button>
+            <button type="button" class="category-filter" data-filter="cosmology" aria-pressed="false">Cosmology</button>
+            <button type="button" class="category-filter" data-filter="photonics" aria-pressed="false">Photonics</button>
+            <button type="button" class="category-filter" data-filter="biophysics" aria-pressed="false">Biophysics</button>
+            <button type="button" class="category-filter" data-filter="condensed" aria-pressed="false">Condensed Matter</button>
+            <button type="button" class="category-filter" data-filter="other" aria-pressed="false">Other Research</button>
+          </nav>
+          <p class="story-status" id="story-status" role="status" aria-live="polite"></p>
         </div>
+      </section>
+
+      <section id="stories" class="section wrap story-section" aria-labelledby="story-section-title">
+        <div class="eyebrow">THE LATEST / <span id="story-total">20 stories</span></div>
+        <h2 id="story-section-title">Research &amp; discoveries<span class="accent">.</span></h2>
+        <p>New questions, careful measurements and unexpected connections.</p>
         <div class="newsroom-list">
             <article class="news-story">
               <div class="news-meta"><time datetime="2026-10-19">19 October 2026</time><span>Photonics &amp; Nanotechnology</span></div>
@@ -317,13 +299,15 @@
         </div>
       </section>
 
-      <section class="review-wrap archive-section" id="archive-section" aria-labelledby="archive-title" hidden>
+      <section class="section shade archive-section" id="archive-section" aria-labelledby="archive-title" hidden>
         <div class="archive-heading">
-          <p class="editorial-intro-label">FROM THE ARCHIVES <span>·</span> SCIENCE IN CONTEXT</p>
-          <h2 id="archive-title">Earlier work, still unfolding.</h2>
-          <p>Research has a long life. Revisit stories from earlier editions.</p>
+          <div class="wrap">
+            <div class="eyebrow">FROM THE ARCHIVES / SCIENCE IN CONTEXT</div>
+            <h2 id="archive-title">Earlier work, still unfolding.</h2>
+            <p>Research has a long life. Revisit stories from earlier editions.</p>
+          </div>
         </div>
-        <ol id="archive-list" class="archive-list"></ol>
+        <ol id="archive-list" class="archive-list wrap"></ol>
       </section>
     </main>
 
